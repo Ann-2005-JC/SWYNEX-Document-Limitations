@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid input accepted and CPM reproduced successfully,Valid input accepted; CPM values reproduced successfully,PASS,Normal input and independent CPM verification
+T02,Missing or empty input,Empty dataset identified; processing should not proceed,Empty dataset correctly identified; processing should not proceed,PASS,Empty DataFrame test; zero data rows
+T03,Constraint violation,Negative raw count detected,Negative raw count detected: 1,PASS,Negative raw count test using a separate working copy
